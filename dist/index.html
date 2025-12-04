@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №7 - Сас Євгеній</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .info-block {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .info-block h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .tasks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .task-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .task-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .task-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .task-title {
+            font-size: 1.3em;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .task-description {
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .task-link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+
+        .task-link:hover {
+            background: #764ba2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Лабораторна робота №7</h1>
+            <p class="subtitle">WEB STORAGE API. АСИНХРОННІСТЬ. ПРОМІСИ. HTTP-ЗАПИТИ. REST API. ПАГІНАЦІЯ</p>
+            <p class="subtitle">Студент: Сас Євгеній, група ІО-31</p>
+        </header>
+
+        <div class="info-block">
+            <h2>Мета роботи:</h2>
+            <p>Придбати практичні навички роботи з LocalStorage, створення промісів, 
+            HTTP-запитами до REST API, пагінацією та асинхронним програмуванням.</p>
+        </div>
+
+        <div class="tasks-grid">
+            <div class="task-card">
+                <div class="task-number">Завдання 1</div>
+                <div class="task-title">Галерея зображень</div>
+                <div class="task-description">
+                    Галерея зображень з модальним вікном basicLightbox та делегуванням подій
+                </div>
+                <a href="./gallery.html" class="task-link">Відкрити завдання</a>
+            </div>
+
+            <div class="task-card">
+                <div class="task-number">Завдання 2</div>
+                <div class="task-title">Форма зворотного зв'язку</div>
+                <div class="task-description">
+                    Форма з збереженням даних у LocalStorage та валідацією
+                </div>
+                <a href="./form.html" class="task-link">Відкрити завдання</a>
+            </div>
+
+            <div class="task-card">
+                <div class="task-number">Завдання 3</div>
+                <div class="task-title">Таймер зворотного відліку</div>
+                <div class="task-description">
+                    Таймер з вибором дати через flatpickr та валідацією
+                </div>
+                <a href="./timer.html" class="task-link">Відкрити завдання</a>
+            </div>
+
+            <div class="task-card">
+                <div class="task-number">Завдання 4</div>
+                <div class="task-title">Генератор промісів</div>
+                <div class="task-description">
+                    Створення та обробка промісів з затримкою
+                </div>
+                <a href="./promise.html" class="task-link">Відкрити завдання</a>
+            </div>
+
+            <div class="task-card">
+                <div class="task-number">Завдання 5</div>
+                <div class="task-title">Пошук зображень</div>
+                <div class="task-description">
+                    HTTP-запити до Pixabay API, SimpleLightbox, індикатор завантаження
+                </div>
+                <a href="./search.html" class="task-link">Відкрити завдання</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
