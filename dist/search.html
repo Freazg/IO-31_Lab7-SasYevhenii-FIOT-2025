@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пошук зображень</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simplelightbox@2.14.2/dist/simple-lightbox.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/izitoast@1.4.0/dist/css/iziToast.min.css">
+    <link rel="stylesheet" href="./src/css/search.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Пошук зображень</h1>
+        
+        <form class="search-form">
+            <input 
+                type="text" 
+                name="searchQuery" 
+                autocomplete="off" 
+                placeholder="Введіть ключове слово для пошуку..."
+                required
+            />
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- Індикатор завантаження -->
+        <div class="loader" style="display: none;"></div>
+
+        <!-- Галерея -->
+        <div class="gallery"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/simplelightbox@2.14.2/dist/simple-lightbox.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/izitoast@1.4.0/dist/js/iziToast.min.js"></script>
+    <script type="module" src="./src/js/search.js"></script>
+</body>
+</html>
